@@ -1,0 +1,25 @@
+services:
+  redis:
+    image: eqalpha/keydb:latest
+
+    container_name: redis
+
+    restart: unless-stopped
+
+    env_file:
+      - .env
+
+    command: keydb-server /etc/keydb/redis.conf
+
+    ports:
+      - "6379:6379"
+
+    volumes:
+      - ./data:/data
+      - ./redis.conf:/etc/keydb/redis.conf
+
+    networks:
+      - redis_network
+
+networks:
+  redis_network:
