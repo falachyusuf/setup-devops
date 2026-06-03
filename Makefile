@@ -14,7 +14,17 @@
 	redis-down \
 	redis-restart \
 	redis-logs \
-	redis-ps
+	redis-ps \
+	registry-up \
+	registry-down \
+	registry-restart \
+	registry-logs \
+	registry-ps \
+	wireguard-up \
+	wireguard-down \
+	wireguard-restart \
+	wireguard-logs \
+	wireguard-ps
 
 install-nginx:
 	bash scripts/nginx.sh
@@ -75,3 +85,39 @@ redis-logs:
 
 redis-ps:
 	bash scripts/redis.sh ps
+
+# =========================
+# REGISTRY --> private registry
+# =========================
+registry-up:
+	bash scripts/registry.sh up
+
+registry-down:
+	bash scripts/registry.sh down
+
+registry-restart:
+	bash scripts/registry.sh restart
+
+registry-logs:
+	bash scripts/registry.sh logs
+
+registry-ps:
+	bash scripts/registry.sh ps
+
+# =========================
+# WIREGUARD
+# =========================
+wireguard-up:
+	bash scripts/wireguard.sh up
+
+wireguard-down:
+	bash scripts/wireguard.sh down
+
+wireguard-restart:
+	bash scripts/wireguard.sh restart
+
+wireguard-logs:
+	bash scripts/wireguard.sh logs
+
+wireguard-ps:
+	bash scripts/wireguard.sh ps
