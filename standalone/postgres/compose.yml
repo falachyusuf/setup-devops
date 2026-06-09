@@ -16,7 +16,9 @@ services:
       - postgres_network
 
     volumes:
-      - ./data:/var/lib/postgresql/data
+      - postgres_data:/var/lib/postgresql/data
 
+volumes:
+  postgres_data:
 networks:
   postgres_network:
