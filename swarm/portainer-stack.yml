@@ -1,12 +1,11 @@
-version: "3.9"
+version: '3.9'
 
 services:
   portainer:
-
     image: portainer/portainer-ce:latest
 
     ports:
-      - "9443:9443"
+      - '9443:9443'
 
     volumes:
       - portainer_data:/data
@@ -32,7 +31,7 @@ services:
       - /var/lib/docker/volumes:/var/lib/docker/volumes
 
     networks:
-      -portainer_network
+      - portainer_network
 
     deploy:
       mode: global

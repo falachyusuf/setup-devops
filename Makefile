@@ -42,12 +42,6 @@ init-swarm:
 deploy-portainer:
 	bash scripts/portainer.sh deploy
 
-portainer-status:
-	bash scripts/portainer.sh status
-
-portainer-logs:
-	bash scripts/portainer.sh logs
-
 # =========================
 # POSTGRESQL
 # =========================
