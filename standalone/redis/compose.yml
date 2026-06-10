@@ -15,11 +15,13 @@ services:
       - "6379:6379"
 
     volumes:
-      - ./data:/data
+      - redis_data:/data
       - ./redis.conf:/etc/keydb/redis.conf
 
     networks:
       - redis_network
 
+volumes:
+  redis_data:
 networks:
   redis_network:
